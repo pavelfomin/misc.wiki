@@ -1,0 +1,46 @@
+==Software Links== 
+
+* [[The Firefox Web Browser|http://www.mozilla.com/firefox/]]
+* [[Avast antivirus|http://www.avast.com]]
+* [[IrfanView Graphic viewer for Windows|http://www.irfanview.net/]]
+* [[ImageMagick software suite to create, edit, and compose bitmap images|http://www.imagemagick.org]]
+* [[GNU Unix utilities for Win32|http://sourceforge.net/projects/unxutils]]
+* [[PuTTY: a free Win32 telnet/ssh client|http://www.chiark.greenend.org.uk/%7Esgtatham/putty/]]
+* [[FileZilla is a fast and reliable FTP client and server|http://filezilla.sourceforge.net/]]
+* [[7-Zip is a file archiver|http://www.7-zip.org/]]
+* [[Form creator|http://phpforms.net/tutorial/html-basics/form-creator.html]]
+* [[Ethereal. The world's most popular network protocol analyzer|http://www.ethereal.com/]]
+* [[Blat - A Win32 command line SMTP mailer|http://sourceforge.net/projects/blat/]]
+
+==Development Tools== 
+* [[Eclipse IDE|http://www.eclipse.org/]]
+* [[Win32|http://www.gnu.org/software/emacs/emacs.html|GNU Emacs]] for [[http://www.gnu.org/software/emacs/windows/ntemacs.html]]
+* [[Clean up your Web pages with HTML TIDY|http://www.w3.org/People/Raggett/tidy/]]
+* [[Projects of the Apache Software Foundation |http://www.apache.org/foundation/projects.html]]
+
+==Documentation== 
+* [[HTML Tutorials|http://phpforms.net/tutorial/tutorial.html]]
+* [[Character entity references in HTML 4.0|http://www.w3.org/TR/REC-html40/|HTML 4.0 Specification]] including [[http://www.w3.org/TR/1998/REC-CSS2-19980512/syndata.html|CSS2 syntax and basic data types]] and [[http://www.w3.org/TR/REC-html40/sgml/entities.html]]
+* [[Oracle9i Database List of Books|http://otn.oracle.com/pls/db901/db901.docindex]]
+
+===XML=== 
+* [[XSLT Reference|http://www.zvon.org/xxl/XSLTreference/Output/index.html]]
+* [[Zvon XSL Tutorial|http://www.zvon.org/HTMLonly/XSLTutorial/Books/Book1/index.html]]
+* [[XSL Tutorial at w3schools|http://www.w3schools.com/xsl/]]
+* [[DevGuru XSL/XSLT index|http://www.devguru.com/Technologies/xslt/quickref/xslt_index.html]]
+* [[Developersdex.com - XML|http://www.developersdex.com/xml/]]
+
+===Design patterns=== 
+* [[Design Patterns|http://en.wikipedia.org/wiki/Design_Patterns]]
+* [[Principles Of Object Oriented Design|http://c2.com/cgi/wiki?PrinciplesOfObjectOrientedDesign]]
+* [[Sun Java Center J2EETM Patterns|http://developer.java.sun.com/developer/technicalArticles/J2EE/patterns/]]
+* [[Ootips - Object Orientation Tips|http://www.ootips.org]]
+
+===Additional Resources=== 
+* [[The serverside.com - your middleware portal|http://theserverside.com/]]
+* [[Bruce Eckel's MindView, Inc: Thinking in Java|http://www.mindview.net/Books]]
+* [[Roedy Green's Java Internet Glossary|http://mindprod.com/jgloss/jgloss.html]]
+* [[Java Guru: Your view of the Java universe|http://www.jguru.com/]]
+* [[CodeGuru website, the online community of software developers|http://www.codeguru.com/java/]]
+* [[Object Management Group|http://www.omg.org]]
+* [[Scott Ambler's Web Site For Object-Oriented Developers|http://www.ambysoft.com/]]
