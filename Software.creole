@@ -20,7 +20,9 @@
 
 ==Documentation== 
 * [[HTML Tutorials|http://phpforms.net/tutorial/tutorial.html]]
-* [[Character entity references in HTML 4.0|http://www.w3.org/TR/REC-html40/|HTML 4.0 Specification]] including [[http://www.w3.org/TR/1998/REC-CSS2-19980512/syndata.html|CSS2 syntax and basic data types]] and [[http://www.w3.org/TR/REC-html40/sgml/entities.html]]
+* [[HTML 4.0 Specification|http://www.w3.org/TR/REC-html40/]]
+**[[CSS2 syntax and basic data types|http://www.w3.org/TR/1998/REC-CSS2-19980512/syndata.html]]
+**[[Character entity references in HTML 4.0|http://www.w3.org/TR/REC-html40/sgml/entities.html]]
 * [[Oracle9i Database List of Books|http://otn.oracle.com/pls/db901/db901.docindex]]
 
 ===XML=== 
