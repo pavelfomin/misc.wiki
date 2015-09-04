@@ -11,7 +11,7 @@ Need a new racket, shoes or any other tennis gear? Visit [[Michael Lynne's Tenni
 * [[US Open Series|http://en.wikipedia.org/wiki/US_Open_Series]]
 ** [[2015 US Open Series|http://en.wikipedia.org/wiki/2015_US_Open_Series#Main_Draw_Finals]]
 
-* 2015 [[2015 US Open|http://en.wikipedia.org/wiki/2015_US_Open_%28tennis%29]]
+* [[2015 US Open|http://en.wikipedia.org/wiki/2015_US_Open_%28tennis%29]]
 ** [[Men's Singles|http://en.wikipedia.org/wiki/2015_US_Open_%E2%80%93_Men%27s_Singles]]
 ** [[Women's Singles|http://en.wikipedia.org/wiki/2015_US_Open_%E2%80%93_Women%27s_Singles]]
 
